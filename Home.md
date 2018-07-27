@@ -29,11 +29,8 @@ Using the **Loader** to load metadata into the interfaces, three possible modes 
 
 To run the applications included in this project, please refer to [User Manual](User-Manual)
 
-To configure the execution of the Metadata-Manager receives an XML configuration file with the needed information to perform the overall process. 
+To configure the execution of the Metadata-Manager, please refer to [Configuration](Configuration), which describes in detail the needed XML configuration file.
 To record the running configurations, the tool uses a database, which allows easy control of changes in the process.
-For an overview of the **configuration file** can be found at: 
-[Configuration](Configuration)
-
 
 
 
