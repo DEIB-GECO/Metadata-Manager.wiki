@@ -1,6 +1,5 @@
 * [Home](./)
-* **Process Configurations**
-  * [General Configurations](./)
-  * [GCM Configurations](./)
-* [Rule Base Generator](./Cleaner)
-* [User feedback](./)
+* [Configuration](./Configuration)
+  * [GCM Configuration](./GCM-Configuration)
+* [Rule Base Generator](./Rule-Base-Generator)
+* [User Feedback](./User-Feedback)
