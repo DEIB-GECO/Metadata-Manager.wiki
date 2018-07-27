@@ -39,6 +39,8 @@ The database allows easy control of changes in the process.
 Explanation on the use of the **configuration file** can be found at: 
 [Configuration](Configuration)
 
+To run the applications built in this project, please refer to [User Manual](User-Manual)
+
 
 
 
