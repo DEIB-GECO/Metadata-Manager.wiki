@@ -1,4 +1,30 @@
-GMQLImporter is the tool we use in the GMQL project to systematically import datasets from publicly available databanks towards its integration for GMQL querying. To handle any type of data source, the process of importation has been abstracted into a general structure that can fit potentially any dataset available and import it as a GDM dataset into GMQL. GMQLImporter receives a configuration file with the needed information to perform the import. The tool uses a database where records the configuration files used when running and allows easy control of changes in the GMQL repository. Usage is explained in [GMQLImporter Console Manual](https://github.com/DEIB-GECO/GMQL-Importer/wiki/Console-manual).
+Metadata-Manager is the tool used within GeCo (Data Driven Genomic Computing) projects to manage metadata in several configurable modes.
+
+Metadata can be queried in two ways:
+* From a web-interface which allows to locate genomic samples based on metadata selection (WIP). This is based on the organization of metadata into an integrated relational database, based on the Genomic Conceptual Model (GCM). Metadata queries over GCM are made available for general use, independent from the GMQL system.
+They produce the URIs of the relevant data in the source repositories.
+For details see: Bernasconi A., Ceri S., Campi A., Masseroli M. _Conceptual Modeling for Genomics: Building an Integrated Repository of Open Data_
+In: Mayr H., Guizzardi G., Ma H., Pastor O. (eds) Conceptual Modeling. ER 2017 Lecture Notes in Computer Science, vol 10650. Springer, Cham DOI10.1007/978-3-319-69904-2_26 [pdf](http://www.bioinformatics.deib.polimi.it/geco/publications/conceptual_modelling.pdf)
+* From GMQL ([http://www.gmql.eu/](http://www.gmql.eu/)). When metadata queries are applied to the GMQL repository and system, they produce sample identifiers in GDM.
+For details see: Masseroli M, Pinoli P, Venco F, Kaitoua A, Jalili V, Palluzzi F, Muller H, Ceri S. _GenoMetric Query Language: A novel approach to large-scale genomic data management._ Bioinformatics 2015; 31(12): 1881-1888. DOI: 10.1093/bioinformatics/btv048 [pdf](http://www.bioinformatics.deib.polimi.it/geco/publications/Bioinformatics-2015-Masseroli-1881-8.pdf)
+
+The Metadata-Manager is structured as a six steps process involving: 
+- **downloader**:...
+- **transformer**
+- **cleaner**
+- **mapper**
+- **normalizer/enrichmer**
+- **constraint checker**
+
+Using the **loader** to load metadata into the interfaces, three possible modes are available:
+1. metadata are used as they are after transformation;
+1. metadata are used as they are after cleaning;
+1. cleaned metadata are unified with integrated metadata and converted to a flattened format (using the **flattener**) usable with GMQL.
+
+
+ systematically import datasets from publicly available databanks towards its integration for GMQL querying. To handle any type of data source, the process of importation has been abstracted into a general structure that can fit potentially any dataset available and import it as a GDM dataset into GMQL. 
+
+GMQLImporter receives a configuration file with the needed information to perform the import. The tool uses a database where records the configuration files used when running and allows easy control of changes in the GMQL repository. Usage is explained in [GMQLImporter Console Manual](https://github.com/DEIB-GECO/GMQL-Importer/wiki/Console-manual).
 
 The overall process is divided in 4 main parts:
 1. [__Initialization__](https://github.com/DEIB-GECO/GMQL-Importer/wiki/Initialization)
