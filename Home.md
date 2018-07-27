@@ -36,8 +36,7 @@ To record the running configurations, the tool uses a database, which allows eas
 
 ## Supporting tools
 
-
-
-
-
+The Metadata-Manager, described above, is supported by two other small tools which allow user interaction:
+* The [Rule Base Generator](Rule-Base-Generator) helps the _integration admin_ to create rules to be used during the _Cleaning_ phase.
+* The [User Feedback](User-Feedback) helps the _integration admin_ to assist the _Enrichment_ process by choosing among proposed solutions, by adding new annotations, or by correcting existing ones.
 
