@@ -1,6 +1,10 @@
-* [Home](./)
-* **Process Configurations**
-  * [General Configurations](./)
-  * [GCM Configurations](./)
-* [Rule Base Generator](./Cleaner)
-* [User feedback](./)
+[Metadata-Manager home](./)
+
+**Usage**
+* [Configuration](./Configuration)
+  * [GCM Configuration](./GCM-Configuration)
+* [User Manual](User-Manual)
+
+**Supporting Tools** 
+* [Rule Base Generator](./Rule-Base-Generator)
+* [User Feedback](./User-Feedback)

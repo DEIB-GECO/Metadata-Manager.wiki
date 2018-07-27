@@ -1,4 +1,4 @@
-What is Metadata-Manager?
+## What is Metadata-Manager?
 
 Metadata-Manager is a tool used within GeCo (Data Driven Genomic Computing) projects to manage metadata in several configurable modes.
 
@@ -6,13 +6,11 @@ Through the Metadata-Manager pipeline metadata are made available for all genomi
 * From a web-interface which allows to locate genomic samples based on metadata selection. This is based on the organization of metadata into an integrated relational database, based on the Genomic Conceptual Model (GCM). Metadata queries over GCM are made available for general use, independent from the GMQL system.
 They produce the URIs of the relevant data in the source repositories.
 For details see: [Bernasconi et al. 2017](http://www.bioinformatics.deib.polimi.it/geco/publications/conceptual_modelling.pdf)
-**[Work in progress]**
-* From GMQL ([http://www.gmql.eu/](http://www.gmql.eu/)). 
+**[This interface is currently a work in progress]**
+* From the GenoMetric Query Language (GMQL), whose interface is available at [http://www.gmql.eu/](http://www.gmql.eu/). 
 When metadata queries are applied to the GMQL repository and system, they produce sample identifiers in GDM.
 For details see: [Masseroli et al. 2015](http://www.bioinformatics.deib.polimi.it/geco/publications/Bioinformatics-2015-Masseroli-1881-8.pdf)
 
-  
-<br>
   
 The Metadata-Manager is structured as a six steps process involving: 
 - **Downloader**: imports metadata at the repository site;
@@ -29,18 +27,16 @@ Using the **Loader** to load metadata into the interfaces, three possible modes 
 
 ![overall process](images/process_wiki.png "overall process")
 
+## Configuration
 
-<!--<img src="images/process_wiki.png"      title="File status diagram"/>-->
- 
+To run the applications included in this project, please refer to [User Manual](User-Manual)
 
-Metadata-Manager receives an XML configuration file with the needed information to perform the overall process. 
-The tool uses a database where the running configurations are recorded. 
-The database allows easy control of changes in the process.
-Explanation on the use of the **configuration file** can be found at: 
-[Configuration](Configuration)
+To configure the execution of the Metadata-Manager, please refer to [Configuration](Configuration), which describes in detail the needed XML configuration file.
+To record the running configurations, the tool uses a database, which allows easy control of changes in the process.
 
+## Supporting tools
 
-
-
-
+The Metadata-Manager, described above, is supported by two other small tools which allow user interaction:
+* The [Rule Base Generator](Rule-Base-Generator) helps the _integration admin_ to create rules to be used during the _Cleaning_ phase.
+* The [User Feedback](User-Feedback) helps the _integration admin_ to assist the _Enrichment_ process by choosing among proposed solutions, by adding new annotations, or by correcting existing ones.
 

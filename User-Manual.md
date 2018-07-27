@@ -16,3 +16,8 @@ For example log -1, 2, 3 will show the last execution’s statistics,
 plus the statistics for the 2 executions done before (if they exist). 
 When input numbers are not valid user is notified.
 * ```–retry``` Metadata-Manager tries to download the failed files on the local datasets (when download is enabled).
+
+
+Inside the project, we also provide two other small tools, which can be run in the following ways:
+* [Rule Base Generator](Rule-Base-Generator): ```java –jar Metadata-Manager.jar configuration_xml_path gmql_conf_folder``` TODO
+* [User Feedback](User-Feedback) ```java –jar Metadata-Manager.jar configuration_xml_path gmql_conf_folder``` TODO
