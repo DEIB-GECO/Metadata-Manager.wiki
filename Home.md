@@ -25,7 +25,8 @@ Using the **Loader** to load metadata into the interfaces, three possible modes 
 1. metadata are used as they are after cleaning;
 1. cleaned metadata are unified with integrated metadata and converted to a flattened format (using the **Flattener**) usable with GMQL.
 
-![overall process](images/process_wiki.png "overall process")
+![overall process](images/process_wiki.png "overall process"){:height="1%" width="1%"}
+
 
 <!--<img src="images/process_wiki.png"      title="File status diagram"/>-->
  
