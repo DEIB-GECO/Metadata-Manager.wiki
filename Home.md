@@ -27,11 +27,14 @@ Using the **Loader** to load metadata into the interfaces, three possible modes 
 
 ![overall process](images/process_wiki.png "overall process")
 
+## Configuration
+
 To run the applications included in this project, please refer to [User Manual](User-Manual)
 
 To configure the execution of the Metadata-Manager, please refer to [Configuration](Configuration), which describes in detail the needed XML configuration file.
 To record the running configurations, the tool uses a database, which allows easy control of changes in the process.
 
+## Supporting tools
 
 
 
