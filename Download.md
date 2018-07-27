@@ -44,3 +44,9 @@ You must import it.polimi.genomics.importer.FileDatabase.{FileDatabase, STAGE} a
   * __Mark dataset outdated files__ (only in download and not in download failed files)
   
      FileDatabase.markAsOutdated(datasetId,stage)
+     
+     
+     
+     Same as for downloading procedure, no unique generic way to download datasets from sources is feasible 
+     so GMQLDownloader represents a type of downloading procedure, where any particular implementation for 
+     downloading different sources can be implemented.

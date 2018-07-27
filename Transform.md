@@ -12,3 +12,22 @@ Method receives the file name, the dataset where it belongs and the source of th
 
 By receiving the source, original path, destination path, original file name and destination file name must transform the original file located in the original path into a bed file with destination name in destination path and return a boolean value indicating wether the transformation was done correctly. The FileDatabase file status management is done in the generic step of the transformation. An example of this generic step is the [metadata replacement for ENCODE](https://github.com/DEIB-GECO/GMQL-Importer/wiki/Metadata-replacement-for-ENCODE-in-GMQLImporter), where known complex metadata names are replaced for easy to read ones.
 
+
+
+
+ For the transformation procedure, 
+although similarities could be found, because of the variety of different NGS formats and the need of transform 
+those to GDM format, GDMTransformer represents a type of transformation procedure, where a particular set of 
+operations can be defined for each source to transform original files into GDM friendly ones. 
+
+
+For transforming procedure, initially complex data file transformation is not needed, 
+but in the future could be, and this problem has to be addressed. 
+TCGA2BED has the files just as GMQLRepository needs them just not in the order it is desired. 
+ENCODE data files come in .gz containers that have to be extracted, 
+their metadata has to be separated into several files, 
+and source metadata files may be in different formats. 
+At the loading stage, GMQLRepository needs to have the following files for each dataset:
+* __Schema__ file describing region data format.
+* Set of __region data__ files in GDM compatible format.
+* Set of __metadata__ with 1 metadata file for each region data file.
