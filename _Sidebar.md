@@ -1,4 +1,4 @@
-[Metadata-Manager home](./)
+[Metadata-Manager](./)
 
 **Usage**
 * [Configuration](./Configuration)
