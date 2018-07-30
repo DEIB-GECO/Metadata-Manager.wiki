@@ -59,7 +59,7 @@ When the Mapper is run, using specific settings (whose location should be specif
 ### Preferences for Enricher
 When the Enricher is run, using specific settings (whose location should be specified as a parameter in [Configuration](Configuration)), the user can, for example, set the following:
 
-* ontological depth for ascendants and descendants
+* ontological depth for ancestors and descendants
 * preferred ontologies for each enrichable GCM attribute
 * match score threshold
 * specific api keys for external services calls
