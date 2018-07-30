@@ -1,4 +1,4 @@
-The Rule-Base-Generator is a tool to assist the integration designer to design and order cleaning rules to be applied during the _Cleaning_ phase.
+The **Rule-Base-Generator** is a tool which assists the _integration designer_ in designing and ordering _cleaning rules_ which are then applied during the _Cleaning_ phase.
 The tool should be used for one source at a time since rules are source specific, as they depend on the specific
 way in which attribute names are encoded at each source.
 
