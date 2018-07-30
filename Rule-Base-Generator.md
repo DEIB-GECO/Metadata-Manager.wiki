@@ -14,6 +14,7 @@ to all keys which are matched by the rule left-hand-side;
 * Update the RuleBase behavior w.r.t. to a specific regular expression by rule substitution.
 
 As a simple example of rule, consider the following:
+
 ```replicates(__[0-9]__)library__biosample__(donor)__(age|sex)(.*)=> $2$1$3$4```
 
 Note that the special "dollar" characters serve as identifiers of the content of the parenthesis in the left hand side part of the rule.
