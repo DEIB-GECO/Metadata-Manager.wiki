@@ -29,11 +29,12 @@ To create mappings between attributes of the source schema (which we call
 The first level contains a number of ```table``` elements, one for each entity in the GCM, which is identified by the attribute "name". 
 This contains an arbitrary number of ```mapping``` elements. This level describes 
 a single mapping between a row in the source file (**SourceKey**) and an attribute of a GCM table (**GlobalKey**).
-A mapping can be of different kinds, this is specified through the attribute "method".
+
+A mapping can be of different kinds, as specified through the attribute "method".
 In the majority of cases the method is not specified, which corresponds to a direct mapping from the source key corresponding value to the GCM attribute value.
 Other times the user may want to specify a manual value (method = "MANUALLY").
-In addition, examples of such "method" functions are CONCAT (to concatenate multiple source key values), CHECKPREC (to define a second choice source key, 
-in case the first corresponded to a null value), REMOVE (to remove a string from the value corresponding to the source key), SUB (to substitute a string to an existing one), UPPERCASE/LOWERCASE.
+Other examples of these "method" functions are CONCAT (to concatenate multiple source key values), CHECKPREC (to define a second choice source key, in case the first corresponds to a null value), REMOVE (to remove a string from the value corresponding to the source key), SUB (to substitute a string to an existing one), UPPERCASE/LOWERCASE.
+
 These methods can be composed and used together on a same mapping by using a dash character. For example, to concatenate words that have been first put in uppercase, we should write: ```metod = "CONCAT-UPPERCASE"```.
 
 
