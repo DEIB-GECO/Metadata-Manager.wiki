@@ -22,7 +22,7 @@ database {
 ### Mappings
 To create mappings between attributes of the source schema (which we call 
 "cleaned keys", since they are produced during the _Cleaning_ phase) and attributes of the global schema 
-(i.e., the GCM) we user an XML file with the following structure.
+(i.e., the GCM) we use an XML file with the following structure.
 
 ![xml_schema](images/mappings_wiki.png "xml schema")
 
