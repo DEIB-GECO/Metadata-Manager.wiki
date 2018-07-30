@@ -51,7 +51,9 @@ These include:
 When the Mapper is run, using specific settings (whose location should be specified as a parameter in [Configuration](Configuration)), the user can, for example, set the following:
 
 ```import_pairs = true```
+
 ```multiple_value_concatenation = ", "```
+
 ```method_character_separation = "-"```
 
 ### Preferences for Enricher
