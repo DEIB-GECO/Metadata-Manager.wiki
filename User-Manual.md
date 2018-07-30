@@ -19,12 +19,12 @@ When input numbers are not valid user is notified.
 
 
 Inside the project, we also provide two other small tools, which can be run in the following ways:
-* [Rule Base Generator](Rule-Base-Generator): ```java -cp target/Metadata-Manager-1.0-SNAPSHOT-jar-with-dependencies.jar it.polimi.genomics.metadata.cleaner.RuleBaseGenerator transformed_files_directory rules_file key_files_directory```
+* [Rule Base Generator](Rule-Base-Generator): ```java -cp Metadata-Manager-1.0-SNAPSHOT-jar-with-dependencies.jar it.polimi.genomics.metadata.cleaner.RuleBaseGenerator transformed_files_directory rules_file key_files_directory```
 
-where:
-* transformed_files_directory is the folder of the transformed files.
-* rules_file is the file that contains the _Rule Base_
-* key_files_directory contains the seen keys, all keys and unseen keys files. 
+  where:
+  * transformed_files_directory is the folder of the transformed files.
+  * rules_file is the file that contains the _Rule Base_
+  * key_files_directory contains the seen keys, all keys and unseen keys files. 
 
 
 
