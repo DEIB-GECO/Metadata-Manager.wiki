@@ -6,6 +6,4 @@ with a set of suggested annotations which could potentially fit for the purpose.
 
 The _integration designer_ can browse these suggestions and select a preferenc. Alternatively he/she can reject them and provide a manual annotation (this requires a source and code coming from an existing ontology on the [Ontology Lookup Service](https://www.ebi.ac.uk/ols/) system).
 
-For execution commands for this application please refer to [User Manual](User-Manual)
-
 The implementation is currently ongoing and will be soon available on this repository. **[Work in progress]**
