@@ -24,5 +24,6 @@ it allows to produce, as a result, a concatenation of the second parenthesis con
 with the first one ```__1__```, with the third one ```age```, and the fourth one which is an empty string in this particular situation.
 
 
-TODO: add link to usage page
-TODO add link to code 
+For execution commands for this application please refer to [User Manual] (https://github.com/DEIB-GECO/Metadata-Manager/wiki/User-Manual)
+
+The implementation is available at this [link] (https://github.com/DEIB-GECO/Metadata-Manager/tree/master/src/main/scala/it/polimi/genomics/metadata/cleaner)
