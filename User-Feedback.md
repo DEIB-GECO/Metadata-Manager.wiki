@@ -4,5 +4,4 @@ Tissue, and Disease with ontological terms and their ids.
 Often the syntactic match score is too low to make an automatic decision. Thus, the value to be annotated is inserted in a particular table
 with a set of suggested annotations which could potentially fit for the purpose.
 
-The integration designer can browse these suggestions and select a preference or reject them and provide his/her manual 
-annotation (this requires a source and code coming from an existing ontology on the []Ontology Lookup Service] (https://www.ebi.ac.uk/ols/) system).
+The _integration designer_ can browse these suggestions and select a preferenc. Alternatively he/she can reject them and provide a manual annotation (this requires a source and code coming from an existing ontology on the [Ontology Lookup Service](https://www.ebi.ac.uk/ols/) system).
