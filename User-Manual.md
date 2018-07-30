@@ -1,6 +1,6 @@
 Running the Metadata-Manager can be performed by command line by invoking the following line:
 
-```java –jar Metadata-Manager.jar configuration_xml_path gmql_conf_folder```
+```java –jar Metadata-Manager-1.0-SNAPSHOT-jar-with-dependencies.jar configuration_xml_path gmql_conf_folder```
 
 (assuming the compiled Scala code is in Metadata-Manager.jar)
 
@@ -20,4 +20,4 @@ When input numbers are not valid user is notified.
 
 Inside the project, we also provide two other small tools, which can be run in the following ways:
 * [Rule Base Generator](Rule-Base-Generator): ```java –jar Metadata-Manager.jar configuration_xml_path gmql_conf_folder``` TODO
-* [User Feedback](User-Feedback) ```java –jar Metadata-Manager.jar configuration_xml_path gmql_conf_folder``` TODO
+* [User Feedback](User-Feedback) **[Work in progress]**
