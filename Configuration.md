@@ -1,7 +1,8 @@
-Metadata-Manager is designed to receive a configuration XML file with the needed parameters to configure downloading, transforming, cleaning, mapping, enriching,  checking, flattening and loading steps of the datasets, to provide a general approach for the formal creation of this file; 
-an XSD schema file is designed to validate any configuration XML file given as input for the tool. 
+Metadata-Manager is designed to receive a configuration XML file with the needed parameters to configure all its steps:
+downloading, transforming, cleaning, mapping, enriching,  checking, flattening and loading.
+An XSD schema file is designed to validate any configuration XML file given as input for the tool. 
 
-The schema comprehends a root node where general settings and a source list are stored. 
+The schema includes a root node where general settings and a source list are stored. 
 Sources represent NGS data providers which provide those genomic data and experimental metadata divided in datasets (examples are ENCODE, TCGA, GDC, Roadmap Epigenomics).
 Each source contains a list of datasets.
 After processing each dataset represents a GDM dataset where every sample has a region data file and a metadata and every sample share the same region data schema. 
