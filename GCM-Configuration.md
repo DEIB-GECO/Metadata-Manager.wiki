@@ -1,4 +1,4 @@
-The GCM configurations include specific specific files used to configure:
+The GCM configurations include specific files used to configure:
 - The connection parameters for the database
 - The mappings used in the _Mapper_ step 
 - Preferences to run the _Mapper_ (which builds the GCM global schema)
