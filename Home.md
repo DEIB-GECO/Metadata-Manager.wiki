@@ -17,8 +17,8 @@ The Metadata-Manager is structured as a six steps process involving:
 - **Transformer**: translates metadata to raw attribute-value pairs;
 - **Cleaner**: produces a collection of clean metadata pairs for each source;
 - **Mapper**: extracts information from cleaned pairs and adds it to GCM;
-- **Normalizer/Enricher**: normalizes GCM values (resorting to generic term-ids that may take specific sets of values) and enriches them (by means of external ontologies) [Work in progress can be found at [Metadata-Normalizer](https://github.com/AndreaColombo/Metadata-Normalizer)];
-- **Constraint Checker**: checks the consistency of the database content with respect to integrity constraints [Work in progress].
+- **Normalizer/Enricher**: normalizes GCM values (resorting to generic term-ids that may take specific sets of values) and enriches them (by means of external ontologies) **[Work in progress can be found at [Metadata-Normalizer](https://github.com/AndreaColombo/Metadata-Normalizer)]**;
+- **Constraint Checker**: checks the consistency of the database content with respect to integrity constraints **[Work in progress]**.
 
 Using the **Loader** to load metadata into the interfaces, three possible modes are available:
 1. metadata are used as they are after transformation;
