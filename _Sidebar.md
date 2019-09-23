@@ -1,5 +1,7 @@
 [Metadata-Manager](./)
 
+[Changelog](./Changelog)
+
 **Usage**
 * [Configuration](./Configuration)
   * [GCM Configuration](./GCM-Configuration)
