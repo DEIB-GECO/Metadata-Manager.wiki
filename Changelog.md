@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 ## [1.0.1] - 2019-09-23
 ### Added
 - In the Biosample table we added the alt_biosample_source_id varchar field, which contains alternative identifiers for biological samples, derived from the source
+- In the Donor table we added the alt_donor_source_id varchar field, which contains alternative identifiers for donors/patients, derived from the source
+- In the Item table we added the alt_item_source_id varchar field, which contains alternative identifiers for items, derived from the source
 
 ### Changed
 
