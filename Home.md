@@ -7,9 +7,8 @@ Through the Metadata-Manager pipeline metadata are made available for all genomi
 * From GenoSurf [(Canakoglu et al. 2019)](https://academic.oup.com/database/article/doi/10.1093/database/baz132/5670757), a web-interface that allows to locate genomic samples based on metadata selection. This is based on the organization of metadata into an integrated relational database, built on the Genomic Conceptual Model (GCM, [Bernasconi et al. 2017](https://link.springer.com/chapter/10.1007/978-3-319-69904-2_26)). Metadata queries over GCM are made available for general use, independent from the GMQL system.
 They produce the URIs of the relevant data in the source repositories.
 
-* From the GenoMetric Query Language (GMQL, [Masseroli et al. 2015](http://www.bioinformatics.deib.polimi.it/geco/publications/Bioinformatics-2015-Masseroli-1881-8.pdf)), whose interface is available at [http://www.gmql.eu/](http://www.gmql.eu/). 
-When metadata queries are applied to the GMQL repository and system, they produce sample identifiers in GDM.
-For details see: [Masseroli et al. 2019](https://academic.oup.com/bioinformatics/article-abstract/35/5/729/5067860)
+* From the GenoMetric Query Language (GMQL, [Masseroli et al. 2015](http://www.bioinformatics.deib.polimi.it/geco/publications/Bioinformatics-2015-Masseroli-1881-8.pdf)), whose interface is available at [http://www.gmql.eu/](http://www.gmql.eu/), described in [Masseroli et al. 2019](https://academic.oup.com/bioinformatics/article-abstract/35/5/729/5067860). 
+When metadata queries are applied to the GMQL repository and system, they produce sample identifiers in the Genomic Data Model (GDM, [Masseroli et al. 2016](https://www.sciencedirect.com/science/article/pii/S1046202316303012)).
 
   
 The Metadata-Manager is structured as a six steps process involving: 
