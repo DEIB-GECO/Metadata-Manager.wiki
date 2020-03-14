@@ -2,6 +2,14 @@ All notable changes to the database loaded using this project will be documented
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
+
+## [1.1] - 2020-03-13
+### Added
+- Data from 1000 Genomes GRCh38 and hg19 datasets (about 2,5k samples each)
+- Updated GDC datasets to 2019-10
+- Updated ENCODE datasets to 2020-01
+
+
 ## [1.0.1] - 2019-09-23
 ### Added
 - In the Biosample table we added the alt_biosample_source_id varchar field, which contains alternative identifiers for biological samples, derived from the source
